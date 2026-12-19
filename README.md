@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="assets/blueprint.png" width="100%" />
+  <img src="assets/blueprint.png" width="60%" />
 </p>
 
 ```text
