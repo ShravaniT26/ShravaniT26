@@ -1,26 +1,22 @@
- <p align="center">
-  <img src="assets/blueprint.png" width="60%" />
-</p>
-
-```text
-~/shravani
-
-PERSONAL DEVELOPMENT LOG
-Dots in Progress.
-
-/about
-```
+&#x20;\<p align="center">   \<img src="assets/blueprint.png" width="60%" /> \</p>
 
 ```yaml
-name: Shravani
-currently: Exploring & Building
-```
-
-```text
-/interests
-
-Backend · Open Source · Linux
-C++ · Java · Python
-
-STATUS: ALWAYS_LEARNING
+~/shravani/
+│
+├── about/
+│   ├── name: Shravani
+│   └── status: Exploring & Building
+│
+├── interests/
+│   ├── Backend Development
+│   ├── Open Source
+│   └── Linux & Systems
+│
+├── languages/
+│   ├── C++
+│   ├── Java
+│   └── Python
+│
+│
+└── STATUS: ALWAYS_LEARNING
 ```
