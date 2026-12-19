@@ -1,8 +1,8 @@
-<p align="center">
-  <sub>PERSONAL DEVELOPMENT LOG</sub>
+ <p align="center">
+  <img src="assets/blueprint.png" width="100%" />
 </p>
 
-<```text
+
 ~/shravani
 
 PERSONAL DEVELOPMENT LOG
@@ -32,8 +32,6 @@ currently:  Learning & experimenting
 
 C++ · Java · Python
 
-
 --------------------------------
 
 STATUS: ALWAYS_LEARNING
-```
