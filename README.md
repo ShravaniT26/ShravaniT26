@@ -2,36 +2,37 @@
   <img src="assets/blueprint.png" width="100%" />
 </p>
 
-```text
-~/shravani
+```diff
++ ~/shravani
 
-PERSONAL DEVELOPMENT LOG
-Dots in Progress.
+  PERSONAL DEVELOPMENT LOG
+  Dots in Progress.
 
---------------------------------
+  --------------------------------
 
-/about
+  /about
 
-name:       Shravani
-role:       Exploring & Building
-currently:  Learning & experimenting
++ name:       Shravani
++ role:       Exploring & Building
++ currently:  Learning & experimenting
 
---------------------------------
+  --------------------------------
 
-/interests
+  /interests
 
-- Backend Development
-- Software Engineering
-- Open Source
-- Linux & Systems
++ Backend Development
++ Software Engineering
++ Open Source
++ Linux & Systems
 
---------------------------------
+  --------------------------------
 
-/languages
+  /languages
 
-C++ · Java · Python
++ C++ · Java · Python
 
---------------------------------
+  
+  --------------------------------
 
-STATUS: ALWAYS_LEARNING
+  STATUS: ALWAYS_LEARNING
 ```
