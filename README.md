@@ -1,32 +1,39 @@
 <p align="center">
-  <img src="assets/blueprint.png" width="100%" alt="Dark minimalist technical blueprint banner" />
+  <sub>PERSONAL DEVELOPMENT LOG</sub>
 </p>
 
-# `~/shravani`
+<```text
+~/shravani
 
-**PERSONAL DEVELOPMENT LOG**
-
+PERSONAL DEVELOPMENT LOG
 Dots in Progress.
 
----
+--------------------------------
 
-### `/about`
-```yaml
-name: Shravani
-role: Exploring & Building
-currently: Learning & experimenting
-```
+/about
 
-### `/interests`
+name:       Shravani
+role:       Exploring & Building
+location:   India
+currently:  Learning & experimenting
+
+--------------------------------
+
+/interests
+
 - Backend Development
 - Software Engineering
 - Open Source
 - Linux & Systems
 
-### `/languages`
-`C++` · `Java` · `Python`
+--------------------------------
+
+/languages
+
+C++ · Java · Python
 
 
----
+--------------------------------
 
-`STATUS: ALWAYS_LEARNING`
+STATUS: ALWAYS_LEARNING
+```
