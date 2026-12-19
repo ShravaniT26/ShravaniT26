@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/blueprint.png" width="60%" />
+  <img src="assets/blueprint.png" width="40%" />
 </p>
 
 ```yaml
