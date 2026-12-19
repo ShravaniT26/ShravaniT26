@@ -9,14 +9,11 @@ Dots in Progress.
 --------------------------------
 
 /about
-```
 
 ```yaml
 name:       Shravani
 role:       Exploring & Building
-location:   India
 currently:  Learning & experimenting
-```
 
 ```text
 --------------------------------
