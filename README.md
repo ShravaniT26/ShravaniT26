@@ -14,7 +14,6 @@ Dots in Progress.
 
 name:       Shravani
 role:       Exploring & Building
-location:   India
 currently:  Learning & experimenting
 
 --------------------------------
@@ -31,18 +30,6 @@ currently:  Learning & experimenting
 /languages
 
 C++ · Java · Python
-
---------------------------------
-
-/tools
-
-Git · GitHub · Flutter · Linux
-
---------------------------------
-
-/projects
-
-github.com/ShravaniT26
 
 --------------------------------
 
