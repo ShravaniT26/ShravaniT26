@@ -1,4 +1,6 @@
-&#x20;\<p align="center">   \<img src="assets/blueprint.png" width="60%" /> \</p>
+<p align="center">
+  <img src="assets/blueprint.png" width="60%" />
+</p>
 
 ```yaml
 ~/shravani/
